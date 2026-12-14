@@ -24,6 +24,17 @@ The model combines historical financial data, financial projections and valuatio
 - DCF Valuation
 - Financial Statement Analysis
 
+- ## Model Screenshots
+
+### Project Summary
+![Project Summary](asian-paints-summary.png)
+
+### Three-Statement Financial Model
+![Three-Statement Model](asian-paints-three-statement-model.png)
+
+### DCF Valuation and Sensitivity Analysis
+![DCF Valuation](asian-paints-dcf-valuation.png)
+
 Project Files
 `Asian_Paints_3Statement_DCF_Model.xlsx` – Complete financial model and valuation workbook.
 
