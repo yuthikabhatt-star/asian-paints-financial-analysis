@@ -1,4 +1,3 @@
-# asian-paints-financial-analysis
 # Asian Paints – Financial Analysis & Valuation
 
 Project Overview
